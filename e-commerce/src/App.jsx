@@ -1,9 +1,7 @@
-// import { Route } from 'lucide-react';
-import './App.css';
 import Navbar from './pages/components/Navbar';
 import HomePage from './pages/HomePage';
 import { BrowserRouter, Routes,Route } from 'react-router-dom';
-
+import FilterNavbar from './pages/components/FilterNavbar';
 function App() {
 
   return (
@@ -15,6 +13,7 @@ function App() {
           element={
             <>
               <Navbar />
+              <FilterNavbar/>
               <HomePage />
             </>
           }
